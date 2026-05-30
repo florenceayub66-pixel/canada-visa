@@ -2,7 +2,7 @@ services:
   - type: web
     name: instantloancash-clone
     env: docker
-    dockerfilePath: Dockerfile
+    buildCommand: "npm install"
     dockerContext: .
     plan: free
     autoDeploy: true
